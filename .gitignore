@@ -1,2 +1,3 @@
-keyvault
-.DS_Store
+keyvault/
+*.age
+*.DS_Store
