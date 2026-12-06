@@ -4,8 +4,7 @@ sudo ./tools/kernel_flash/l4t_initrd_flash.sh \
   --uefi-keys ~/keyvault/uefi_keys/uefi_keys.conf \
   --network usb0 \
   --showlogs \
-  -p "-c bootloader/generic/cfg/flash_t234_qspi.xml" \
-  jetson-orin-nano-devkit-super internal
+  p3768-0000-p3767-0000-super-qspi internal
 
 sudo ROOTFS_ENC=1 ./tools/kernel_flash/l4t_initrd_flash.sh \
   --no-flash \
